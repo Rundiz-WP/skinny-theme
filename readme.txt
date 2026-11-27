@@ -19,7 +19,7 @@ This is the classic theme.
 
 This file is required by Theme Check.
 
-Tested up to PHP 8.5.
+Tested up to PHP 8.6.
 
 == Changelog ==
 = 0.1 =
